@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+    <title>CMDb</title>
+</head>
+<body>
+    <div class="grid-container">
+
+        <!-- HEADER -->
+        <header class="grid-header">
+            <nav>
+                <ul id="navigation" class="nav-list">
+                    <li  class="currentnavlink"><a href="index.html" class="menutext" title="Hem">🏠Hem</a></li>
+                    <li><a href="profile.html" class="menutext" title="Kontakt">🧒🏼Profil</a></li>
+                    <li><a href="#" class="menutext" title="Om oss">❔Om oss</a></li>
+                    <li><a href="#" class="menutext" title="Kontakt">📞Kontakt</a></li>
+                </ul>
+                <img src="./images/hamburger.png" id="hamburgermenu" alt="Menyknapp" aria-controls="navigation" aria-expanded="false" onclick="toggleHamburger()">
+            </nav>
+        </header>
+
+
+        <!-- ASIDE -->
+        <aside class="grid-aside">
+            <img src="images/logo.png" alt="logga" class="logo">
+            <h1 class = "username"></h1>
+            <p>Finns inte median du vill betygsätta?</p>
+            <article class="ratestars"> 
+                <!--Källa: https://www.w3schools.com/tags/att_data-.asp-->
+                <img src="./images/rottentomato1.png" alt = "rutten tomat-ikon" data-score="-1" class="ratingicon">
+                <img src="./images/ratingstarempty.png" alt = "stjärna tom ikon" data-score="1" class="ratingicon">
+                <img src="./images/ratingstarempty.png" alt = "stjärna tom ikon" data-score="2" class="ratingicon">
+                <img src="./images/ratingstarempty.png" alt = "stjärna tom ikon" data-score="3" class="ratingicon">
+                <img src="./images/ratingstarempty.png" alt = "stjärna tom ikon" data-score="4" class="ratingicon">
+                <img src="./images/ratingstarempty.png" alt = "stjärna tom ikon"data-score="5" class="ratingicon">
+            </article>
+            <input id="imdbIdInput" placeholder="Skriv in ImdbId här">
+            <input id="titleInput" placeholder="Skriv en titel här...">
+            <textarea id="reviewInput" class="inputreview" placeholder="Skriv din recension här..."></textarea>
+            <button id="reviewBtn" class="Btn">Skicka bidrag</button>
+        </aside>
+
+
+        <!-- MAIN -->
+        <main class="grid-main">
+            <div class ="containermaxwidth1300">
+                <select id="dropdown" name="dropdown" aria-label="Välj kategori">
+                    <option value="allmedia">All media</option>
+                    <option value="Filmer">Filmer</option>
+                    <option value="Tv-serier">Tv-serier</option>
+                </select>
+                <h1 class ="top3Txt">Topp 3 media</h1>
+                <section class="top3"></section>
+                <h1 class ="top10Txt">Topp 10 media</h1>
+                <section class="top10"></section>
+                <h1 class ="trendingTxt">Populära media just nu</h1>
+                <section class="trending"></section>                         
+            </div>   
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="grid-footer">
+            <a href="https://www.facebook.com" title="Länk till vår facebook">
+                <img src="images/facebook.png" alt="facebook-logotyp">
+            </a>
+            <a href="https://www.instagram.com" title="Länk till vår instgram">
+                <img src="images/instagram.png" alt="Instagram-logotyp">
+            </a>
+            • Copyright © • Tina Johansson • All rights reserved • <a href="mailto:tijo2302@student.miun.se" class="mail" alt="Länk till vår mail" title="Länk till vår mail">Kontakta oss</a>
+        </footer>
+
+        <!-- Hämtar funktioner från .js -->
+        <script src="js/main.js" type="module"></script> 
+        <script src="js/hamburger.js"></script>
+        <script src="js/ratinghandler.js" type="module"></script>
+    </div>
+</body>
+</html>
+
